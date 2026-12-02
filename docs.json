@@ -23,7 +23,9 @@
           "federal-pacific-panel",
           "zinsco-panel",
           "old-fuse-box",
-          "meter-tampering"
+          "meter-tampering",
+          "utility-coordination-for-meter-upgrade",
+          "nec-panel-upgrade-requirements"
         ]
       },
       {
@@ -49,14 +51,20 @@
         "group": "Surge & Safety",
         "pages": [
           "flickering-lights-electrical-symptom",
-          "burning-smell-electrical-panel"
+          "burning-smell-electrical-panel",
+          "whole-house-surge-protection-integration",
+          "type-3-surge-protector",
+          "florida-building-code-for-surge-protection",
+          "telecommunication-surge-protection"
         ]
       },
       {
         "group": "Standards & Licensing",
         "pages": [
           "florida-electrical-code",
-          "tampa-bay-electrical-permit"
+          "tampa-bay-electrical-permit",
+          "clearwater-electrical-codes",
+          "st-pete-electrical-codes"
         ]
       },
       {
@@ -64,14 +72,24 @@
         "pages": [
           "amperage-upgrade",
           "load-center",
+          "overhead-service-drop",
+          "underground-service-lateral",
+          "weatherhead",
           "neutral-bus-bar",
+          "bonding-jumper",
           "main-disconnect",
           "ground-fault-circuit-interrupter",
           "electrical-utility-connection",
           "insufficient-electrical-capacity",
+          "lack-of-grounding-electrical-system",
           "energy-efficiency-compliance",
           "home-insurance-requirements-electrical-upgrades",
-          "home-electrical-capacity-increase"
+          "home-electrical-capacity-increase",
+          "load-balancing-electrical",
+          "ul-certification",
+          "nec-article-285",
+          "response-time",
+          "ansi-c6241"
         ]
       },
       {
