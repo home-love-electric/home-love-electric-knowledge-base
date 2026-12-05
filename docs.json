@@ -54,7 +54,12 @@
           "burning-smell-electrical-panel",
           "whole-house-surge-protection-integration",
           "type-3-surge-protector",
+          "hvac-systems-surge-protection",
+          "ethernet-line-surge-protection",
+          "repeated-breaker-tripping",
           "florida-building-code-for-surge-protection",
+          "failure-indicator-of-surge-protectors",
+          "ieee-surge-protection-standards",
           "telecommunication-surge-protection"
         ]
       },
@@ -89,6 +94,7 @@
           "ul-certification",
           "nec-article-285",
           "response-time",
+          "ieee-c6241",
           "ansi-c6241"
         ]
       },
