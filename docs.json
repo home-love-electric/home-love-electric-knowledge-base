@@ -44,7 +44,8 @@
       {
         "group": "Lighting",
         "pages": [
-          "dimming-lights-electrical-symptom"
+          "dimming-lights-electrical-symptom",
+          "home-insurance-lightning-claim"
         ]
       },
       {
@@ -55,10 +56,14 @@
           "whole-house-surge-protection-integration",
           "type-3-surge-protector",
           "hvac-systems-surge-protection",
+          "coaxial-cable-surge-protection",
           "ethernet-line-surge-protection",
           "repeated-breaker-tripping",
+          "maintenance-of-surge-protection-equipment",
           "florida-building-code-for-surge-protection",
+          "insurance-requirements-for-surge-protection",
           "failure-indicator-of-surge-protectors",
+          "installation-checklist-for-surge-protectors",
           "ieee-surge-protection-standards",
           "telecommunication-surge-protection"
         ]
@@ -68,6 +73,7 @@
         "pages": [
           "florida-electrical-code",
           "tampa-bay-electrical-permit",
+          "tampa-electrical-codes",
           "clearwater-electrical-codes",
           "st-pete-electrical-codes"
         ]
@@ -92,6 +98,8 @@
           "home-electrical-capacity-increase",
           "load-balancing-electrical",
           "ul-certification",
+          "tvss",
+          "degradation-of-electrical-components",
           "nec-article-285",
           "response-time",
           "ieee-c6241",
