@@ -55,6 +55,9 @@
           "burning-smell-electrical-panel",
           "whole-house-surge-protection-integration",
           "type-3-surge-protector",
+          "transient-voltage-surge-suppressor",
+          "siemens-surge-protector",
+          "square-d-surge-protector",
           "hvac-systems-surge-protection",
           "coaxial-cable-surge-protection",
           "ethernet-line-surge-protection",
@@ -101,6 +104,7 @@
           "tvss",
           "degradation-of-electrical-components",
           "nec-article-285",
+          "sensitive-appliance-protection",
           "response-time",
           "ieee-c6241",
           "ansi-c6241"
