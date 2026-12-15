@@ -58,11 +58,15 @@
           "transient-voltage-surge-suppressor",
           "siemens-surge-protector",
           "square-d-surge-protector",
+          "eaton-surge-protector",
           "hvac-systems-surge-protection",
           "coaxial-cable-surge-protection",
           "ethernet-line-surge-protection",
+          "nema-4x-surge-protector",
+          "appliance-damage-from-surges",
           "repeated-breaker-tripping",
           "maintenance-of-surge-protection-equipment",
+          "nec-surge-protection-requirements",
           "florida-building-code-for-surge-protection",
           "insurance-requirements-for-surge-protection",
           "failure-indicator-of-surge-protectors",
@@ -76,6 +80,7 @@
         "pages": [
           "florida-electrical-code",
           "tampa-bay-electrical-permit",
+          "periodic-inspection-of-surge-protection-systems",
           "tampa-electrical-codes",
           "clearwater-electrical-codes",
           "st-pete-electrical-codes"
@@ -104,8 +109,11 @@
           "tvss",
           "degradation-of-electrical-components",
           "nec-article-285",
+          "connected-equipment-warranty",
           "sensitive-appliance-protection",
+          "clamping-voltage",
           "response-time",
+          "audible-alarm",
           "ieee-c6241",
           "ansi-c6241"
         ]
