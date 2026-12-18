@@ -25,7 +25,8 @@
           "old-fuse-box",
           "meter-tampering",
           "utility-coordination-for-meter-upgrade",
-          "nec-panel-upgrade-requirements"
+          "nec-panel-upgrade-requirements",
+          "main-electrical-panel-surge-protection"
         ]
       },
       {
@@ -45,7 +46,8 @@
         "group": "Lighting",
         "pages": [
           "dimming-lights-electrical-symptom",
-          "home-insurance-lightning-claim"
+          "home-insurance-lightning-claim",
+          "status-indicator-lights"
         ]
       },
       {
@@ -107,10 +109,12 @@
           "load-balancing-electrical",
           "ul-certification",
           "tvss",
+          "metal-oxide-varistor",
           "degradation-of-electrical-components",
           "nec-article-285",
           "connected-equipment-warranty",
           "sensitive-appliance-protection",
+          "joule-rating",
           "clamping-voltage",
           "response-time",
           "audible-alarm",
