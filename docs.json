@@ -46,6 +46,7 @@
         "group": "Lighting",
         "pages": [
           "dimming-lights-electrical-symptom",
+          "lightning-strike-protection",
           "home-insurance-lightning-claim",
           "status-indicator-lights"
         ]
@@ -57,6 +58,7 @@
           "burning-smell-electrical-panel",
           "whole-house-surge-protection-integration",
           "whole-house-surge-protection-installation",
+          "point-of-entry-surge-protection",
           "service-entrance-surge-protection",
           "type-1-surge-protectors",
           "type-2-surge-protectors",
@@ -69,16 +71,20 @@
           "hvac-systems-surge-protection",
           "coaxial-cable-surge-protection",
           "ethernet-line-surge-protection",
+          "telephone-line-surge-protection",
           "nema-4x-surge-protector",
+          "internal-surges",
           "appliance-damage-from-surges",
           "repeated-breaker-tripping",
           "maintenance-of-surge-protection-equipment",
           "nec-surge-protection-requirements",
           "florida-building-code-for-surge-protection",
           "insurance-requirements-for-surge-protection",
+          "maximum-surge-current",
           "failure-indicator-of-surge-protectors",
           "installation-checklist-for-surge-protectors",
           "ieee-surge-protection-standards",
+          "utility-surge-protection",
           "telecommunication-surge-protection"
         ]
       },
@@ -120,6 +126,7 @@
           "nec-article-285",
           "homeowners-insurance-policy-discounts",
           "connected-equipment-warranty",
+          "manufacturer-warranty",
           "sensitive-appliance-protection",
           "joule-rating",
           "clamping-voltage",
